@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOID — Premium Hoodies</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Italiana&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas" id="bgCanvas">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">VOID</span>
+      <span class="logo-dot">●</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+      <li><a href="#shop" class="nav-link" data-text="Shop">Shop</a></li>
+      <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+      <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" aria-label="Cart">
+        <span class="cart-icon">⊕</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>NEW COLLECTION — 2025</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line" data-text="WEAR">WEAR</span>
+        <span class="title-line italic" data-text="THE">THE</span>
+        <span class="title-line" data-text="VOID">VOID</span>
+      </h1>
+      <p class="hero-sub">Minimalist streetwear. Maximal presence.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn-primary">
+          <span>Explore Collection</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-marquee-wrap">
+      <div class="hero-marquee">
+        
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section class="shop" id="shop">
+    <div class="section-header">
+      <p class="section-label">— COLLECTION</p>
+      <h2 class="section-title">Signature Pieces</h2>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="oversized">Oversized</button>
+      <button class="filter-btn" data-filter="zip">Zip-Up</button>
+      <button class="filter-btn" data-filter="limited">Limited</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-category="limited">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="Bink1.png" alt="" class="card-img" />
+            <img src="Bink2.png" alt="Obsidian Oversized Hoodie Back" class="card-img card-img-back" />
+          </div>
+          <div class="card-badge">Limited</div>
+          <div class="card-overlay">
+            <button class="quick-add" data-name="Obsidian Oversized" data-price="149">Quick Add</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">01</span>
+            <span class="card-tag">Oversized Fit</span>
+          </div>
+          <h3 class="card-name">Obsidian Oversized</h3>
+          <div class="card-footer">
+            <span class="card-price">$149</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#111"></span>
+              <span class="color-dot" style="background:#fff; border:1px solid #444"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="zip">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="Blue1.png" alt="Phantom Zip Hoodie" class="card-img" />
+            <img src="Blue2.png" alt="Phantom Zip Hoodie Back" class="card-img card-img-back" />
+          </div>
+          <div class="card-overlay">
+            <button class="quick-add" data-name="Phantom Zip" data-price="169">Quick Add</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">02</span>
+            <span class="card-tag">Zip-Up</span>
+          </div>
+          <h3 class="card-name">Phantom Zip</h3>
+          <div class="card-footer">
+            <span class="card-price">$169</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#222"></span>
+              <span class="color-dot" style="background:#888"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="oversized">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="White1.png" class="card-img" />
+            <img src="White2.png" alt="Eclipse Pullover Back" class="card-img card-img-back" />
+          </div>
+          <div class="card-overlay">
+            <button class="quick-add" data-name="Eclipse Pullover" data-price="139">Quick Add</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">03</span>
+            <span class="card-tag">Pullover</span>
+          </div>
+          <h3 class="card-name">Eclipse Pullover</h3>
+          <div class="card-footer">
+            <span class="card-price">$139</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#111"></span>
+              <span class="color-dot" style="background:#f5f5f5; border:1px solid #444"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="limited">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="Browen1.png" alt="Void Core Drop" class="card-img" />
+            <img src="Browen2.png" alt="Void Core Drop Back" class="card-img card-img-back" />
+          </div>
+          <div class="card-badge">Sold Out</div>
+          <div class="card-overlay">
+            <button class="quick-add disabled" data-name="Void Core Drop" data-price="199" disabled>Notify Me</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">04</span>
+            <span class="card-tag">Limited Drop</span>
+          </div>
+          <h3 class="card-name">Void Core Drop</h3>
+          <div class="card-footer">
+            <span class="card-price">$199</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#000"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="oversized">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="Red1.png" alt="Marble Wash Oversized" class="card-img" />
+            <img src="Red2.png" alt="Marble Wash Oversized Back" class="card-img card-img-back" />
+          </div>
+          <div class="card-overlay">
+            <button class="quick-add" data-name="Marble Wash Oversized" data-price="155">Quick Add</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">05</span>
+            <span class="card-tag">Oversized</span>
+          </div>
+          <h3 class="card-name">Marble Wash Oversized</h3>
+          <div class="card-footer">
+            <span class="card-price">$155</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#e0e0e0; border:1px solid #444"></span>
+              <span class="color-dot" style="background:#111"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="zip">
+        <div class="card-media">
+          <div class="card-img-wrap">
+            <img src="Black1.png" alt="Monolith Full-Zip" class="card-img" />
+            <img src="Black2.png" />
+          </div>
+          <div class="card-overlay">
+            <button class="quick-add" data-name="Monolith Full-Zip" data-price="175">Quick Add</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-meta">
+            <span class="card-num">06</span>
+            <span class="card-tag">Full Zip</span>
+          </div>
+          <h3 class="card-name">Monolith Full-Zip</h3>
+          <div class="card-footer">
+            <span class="card-price">$175</span>
+            <div class="card-colors">
+              <span class="color-dot" style="background:#111"></span>
+              <span class="color-dot" style="background:#fff; border:1px solid #444"></span>
+              <span class="color-dot" style="background:#555"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <div class="features-strip">
+    <div class="feature-item">
+      <span class="feature-icon">◈</span>
+      <span>Premium 400GSM Fleece</span>
+    </div>
+    <div class="feature-sep">—</div>
+    <div class="feature-item">
+      <span class="feature-icon">◈</span>
+      <span>Free Shipping Over $100</span>
+    </div>
+    <div class="feature-sep">—</div>
+    <div class="feature-item">
+      <span class="feature-icon">◈</span>
+      <span>30-Day Returns</span>
+    </div>
+    <div class="feature-sep">—</div>
+    <div class="feature-item">
+      <span class="feature-icon">◈</span>
+      <span>Limited Drops Only</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="section-label">— THE STORY</p>
+        <h2 class="about-title">Born from<br /><em>silence</em> &<br />precision.</h2>
+        <p class="about-body">VOID was founded on a single principle: that true luxury lives in restraint. We don't follow trends. We exist outside of them — crafting each piece with obsessive attention to weight, drape, and silence.</p>
+        <p class="about-body">Every hoodie is cut, sewn, and finished in small batches. When it's gone, it's gone. No restocks. No compromises.</p>
+        <a href="#shop" class="btn-primary">Shop the Collection</a>
+      </div>
+      <div class="about-visual">
+        <div class="about-img-stack">
+          <img src="oversized-hoodie-black-mens_1200x1200.webp"alt="9f405cf9-a710-47ea-b91a-fd98248055f4-1000x1000-rbVfSoVYi9UqajR0IjzsVbZSuC7nxs9nKpJDGb8G" />
+          <img src="MRM241026BLK_3_800x.webp" alt="Brand detail" class="MRM241026BLK_3_800x" />
+        </div>
+        <div class="about-stat-block">
+          <div class="about-stat">
+            <span class="stat-num">400</span>
+            <span class="stat-label">GSM Weight</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-num">18</span>
+            <span class="stat-label">Drops per Year</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="section-label">— GET IN TOUCH</p>
+      <h2 class="contact-title">Let's talk.</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="What's on your mind?" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary form-submit">
+          <span>Send Message</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text">VOID</span>
+        <p>Minimalist streetwear.<br />Maximal presence.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="#shop">Oversized</a>
+          <a href="#shop">Zip-Up</a>
+          <a href="#shop">Limited Drops</a>
+        </div>
+        <div class="footer-col">
+          <h4>Brand</h4>
+          <a href="#about">Our Story</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Lookbook</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 VOID Apparel. All rights reserved.</span>
+      <span>Made with obsession.</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
